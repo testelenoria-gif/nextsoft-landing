@@ -4,6 +4,7 @@ const products = [
   { name: "ObraX", path: "/obrax", borderClass: "border-obra", textClass: "text-obra" },
   { name: "Turnomatico", path: "/turnomatico", borderClass: "border-turno", textClass: "text-turno" },
   { name: "ClubSync", path: "/clubsync", borderClass: "border-club", textClass: "text-club" },
+  { name: "Synkro", path: "/synkro", borderClass: "border-synkro", textClass: "text-synkro" },
 ];
 
 export default function Footer() {

@@ -6,6 +6,7 @@ import HomePage from './pages/HomePage';
 import ObraXPage from './pages/ObraXPage';
 import TurnomaticoPage from './pages/TurnomaticoPage';
 import ClubSyncPage from './pages/ClubSyncPage';
+import SynkroPage from './pages/SynkroPage';
 
 function ScrollToTop() {
   const { pathname } = useLocation();
@@ -24,6 +25,7 @@ export default function App() {
           <Route path="/obrax" element={<ObraXPage />} />
           <Route path="/turnomatico" element={<TurnomaticoPage />} />
           <Route path="/clubsync" element={<ClubSyncPage />} />
+          <Route path="/synkro" element={<SynkroPage />} />
         </Routes>
       </main>
       <Footer />

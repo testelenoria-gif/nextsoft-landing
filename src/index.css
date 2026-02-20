@@ -17,6 +17,8 @@
   --color-turno-light: #34D399;
   --color-club: #8B5CF6;
   --color-club-light: #A78BFA;
+  --color-synkro: #EF4444;
+  --color-synkro-light: #F87171;
   --font-display: 'Space Grotesk', sans-serif;
   --font-body: 'DM Sans', sans-serif;
   --font-mono: 'JetBrains Mono', monospace;
@@ -69,3 +71,4 @@ body::before {
 .bg-radial-obra { background: radial-gradient(circle, rgba(245, 158, 11, 0.12) 0%, transparent 70%); }
 .bg-radial-turno { background: radial-gradient(circle, rgba(16, 185, 129, 0.12) 0%, transparent 70%); }
 .bg-radial-club { background: radial-gradient(circle, rgba(139, 92, 246, 0.12) 0%, transparent 70%); }
+.bg-radial-synkro { background: radial-gradient(circle, rgba(239, 68, 68, 0.12) 0%, transparent 70%); }

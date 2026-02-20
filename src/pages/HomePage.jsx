@@ -48,6 +48,21 @@ const products = [
       'Dashboard de rentabilidad',
     ],
   },
+  {
+    icon: '/logos/synkro-icon.svg',
+    color: 'synkro',
+    name: 'Synkro',
+    tagline: 'Asistencia Inteligente',
+    slug: '/synkro',
+    desc: 'Control de asistencia y gestion de RRHH. Marcacion biometrica, turnos laborales y reportes en tiempo real.',
+    features: [
+      'Control de asistencia',
+      'Gestion de turnos',
+      'Geolocalizacion',
+      'App movil empleados',
+      'Reportes y metricas',
+    ],
+  },
 ];
 
 const values = [
@@ -94,8 +109,8 @@ export default function HomePage() {
 
           {/* Description */}
           <p className="max-w-lg text-base sm:text-lg text-ns-muted mt-10 leading-relaxed animate-slide-up-delay-2">
-            Soluciones SaaS para gestion de obras, turnos inteligentes y clubes
-            deportivos. Disenado en Chile, pensado para Latinoamerica.
+            Soluciones SaaS para gestion de obras, turnos inteligentes, clubes
+            deportivos y asistencia laboral. Disenado en Chile, pensado para Latinoamerica.
           </p>
 
           {/* CTA */}
@@ -131,11 +146,11 @@ export default function HomePage() {
             Ecosistema NextSoft
           </h2>
           <p className="text-lg text-ns-muted max-w-xl mb-16">
-            Tres plataformas SaaS independientes, cada una con identidad visual
+            Cuatro plataformas SaaS independientes, cada una con identidad visual
             propia dentro del sistema de marca NextSoft.
           </p>
 
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
             {products.map((product) => (
               <ProductCard key={product.name} {...product} />
             ))}
@@ -205,9 +220,23 @@ export default function HomePage() {
               </Link>
               <Link
                 to="/turnomatico"
-                className="inline-flex items-center gap-2 border border-ns-border text-ns-text rounded-xl px-8 py-4 font-semibold hover:border-ns-primary hover:text-ns-white transition"
+                className="inline-flex items-center gap-2 border border-ns-border text-ns-text rounded-xl px-8 py-4 font-semibold hover:border-turno hover:text-ns-white transition"
               >
                 Ver Turnomatico
+                <ArrowRight className="w-4 h-4" />
+              </Link>
+              <Link
+                to="/clubsync"
+                className="inline-flex items-center gap-2 border border-ns-border text-ns-text rounded-xl px-8 py-4 font-semibold hover:border-club hover:text-ns-white transition"
+              >
+                Ver ClubSync
+                <ArrowRight className="w-4 h-4" />
+              </Link>
+              <Link
+                to="/synkro"
+                className="inline-flex items-center gap-2 border border-ns-border text-ns-text rounded-xl px-8 py-4 font-semibold hover:border-synkro hover:text-ns-white transition"
+              >
+                Ver Synkro
                 <ArrowRight className="w-4 h-4" />
               </Link>
             </div>

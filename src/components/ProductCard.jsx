@@ -25,6 +25,14 @@ const colorMap = {
     iconBg: "bg-club/15",
     iconBorder: "border-club/30",
   },
+  synkro: {
+    text: "text-synkro",
+    border: "border-synkro",
+    glowShadow: "shadow-[0_8px_40px_rgba(239,68,68,0.15)]",
+    barGradient: "from-synkro to-synkro-light",
+    iconBg: "bg-synkro/15",
+    iconBorder: "border-synkro/30",
+  },
 };
 
 export default function ProductCard({ name, tagline, description, features = [], color, icon, slug }) {

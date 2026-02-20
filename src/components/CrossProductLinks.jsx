@@ -34,6 +34,17 @@ const allProducts = [
     iconBg: "bg-club/15",
     iconBorder: "border-club/30",
   },
+  {
+    slug: "synkro",
+    name: "Synkro",
+    tagline: "Asistencia inteligente",
+    icon: "/logos/synkro-icon.svg",
+    path: "/synkro",
+    textClass: "text-synkro",
+    borderHover: "hover:border-synkro",
+    iconBg: "bg-synkro/15",
+    iconBorder: "border-synkro/30",
+  },
 ];
 
 export default function CrossProductLinks({ current }) {
@@ -48,7 +59,7 @@ export default function CrossProductLinks({ current }) {
         </p>
 
         {/* Grid */}
-        <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 max-w-2xl mx-auto">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 max-w-4xl mx-auto">
           {others.map((product) => (
             <Link
               key={product.slug}

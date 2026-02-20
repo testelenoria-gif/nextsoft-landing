@@ -6,6 +6,7 @@ const navLinks = [
   { name: "ObraX", path: "/obrax", colorClass: "text-obra" },
   { name: "Turnomatico", path: "/turnomatico", colorClass: "text-turno" },
   { name: "ClubSync", path: "/clubsync", colorClass: "text-club" },
+  { name: "Synkro", path: "/synkro", colorClass: "text-synkro" },
 ];
 
 export default function Navbar() {
