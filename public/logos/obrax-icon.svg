@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 56 56">
+  <defs>
+    <linearGradient id="og" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F59E0B"/>
+      <stop offset="100%" stop-color="#FBBF24"/>
+    </linearGradient>
+  </defs>
+  <rect width="56" height="56" rx="14" fill="url(#og)"/>
+  <!-- Hard hat -->
+  <path d="M16 32h24v3a3 3 0 01-3 3H19a3 3 0 01-3-3v-3z" fill="white" opacity="0.95"/>
+  <path d="M18 32c0-8 4-14 10-14s10 6 10 14" fill="white" opacity="0.85"/>
+  <rect x="26" y="14" width="4" height="6" rx="1" fill="white"/>
+  <!-- X mark -->
+  <path d="M35 40l6 6M41 40l-6 6" stroke="white" stroke-width="2.5" stroke-linecap="round" opacity="0.7"/>
+</svg>
