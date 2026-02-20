@@ -9,7 +9,7 @@ const products = [
 export default function Footer() {
   return (
     <footer className="border-t border-ns-border bg-ns-black">
-      <div className="max-w-[1200px] mx-auto px-6 lg:px-10 py-16 flex flex-col items-center gap-8">
+      <div className="max-w-7xl mx-auto px-8 sm:px-12 lg:px-16 py-16 flex flex-col items-center gap-8">
         {/* Logo */}
         <Link to="/" className="font-display font-bold text-2xl select-none">
           <span className="text-ns-white">Next</span>

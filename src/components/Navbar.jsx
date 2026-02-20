@@ -28,7 +28,7 @@ export default function Navbar() {
   return (
     <>
       <nav className="fixed top-0 left-0 right-0 z-50 bg-ns-black/90 backdrop-blur-md border-b border-ns-border">
-        <div className="max-w-[1200px] mx-auto px-6 lg:px-10 flex items-center justify-between h-16 lg:h-20">
+        <div className="max-w-7xl mx-auto px-8 sm:px-12 lg:px-16 flex items-center justify-between h-16 lg:h-20">
           {/* Logo */}
           <Link to="/" className="font-display font-bold text-2xl select-none">
             <span className="text-ns-white">Next</span>

@@ -41,7 +41,7 @@ export default function CrossProductLinks({ current }) {
 
   return (
     <section className="py-16">
-      <div className="max-w-[1200px] mx-auto px-6 lg:px-10">
+      <div className="max-w-7xl mx-auto px-8 sm:px-12 lg:px-16">
         {/* Heading */}
         <p className="font-mono text-xs tracking-widest uppercase text-ns-primary-light mb-8 text-center">
           Tambien de NextSoft

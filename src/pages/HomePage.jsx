@@ -69,31 +69,31 @@ export default function HomePage() {
   return (
     <>
       {/* ─── HERO ─── */}
-      <section className="min-h-screen flex flex-col justify-center items-center text-center relative">
+      <section className="min-h-screen flex flex-col justify-center items-center text-center relative px-6 lg:px-10 pt-20">
         {/* Background glow */}
-        <div className="absolute bg-radial-blue w-[600px] h-[600px] top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 pointer-events-none" />
+        <div className="absolute bg-radial-blue w-[700px] h-[700px] top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 pointer-events-none" />
 
-        <div className="relative z-10 flex flex-col items-center animate-fade-in">
+        <div className="relative z-10 flex flex-col items-center animate-fade-in max-w-4xl mx-auto">
           {/* Badge */}
-          <div className="inline-flex items-center gap-2 border border-ns-border rounded-full px-4 py-2 mb-8">
-            <span className="w-1.5 h-1.5 rounded-full bg-ns-primary animate-pulse-dot" />
-            <span className="font-mono text-xs tracking-widest uppercase text-ns-primary-light">
+          <div className="inline-flex items-center gap-3 border border-ns-border rounded-full px-6 py-2.5 mb-12">
+            <span className="w-2 h-2 rounded-full bg-ns-primary animate-pulse-dot" />
+            <span className="font-mono text-[11px] tracking-[3px] uppercase text-ns-primary-light">
               Ecosistema SaaS — 2026
             </span>
           </div>
 
           {/* Logo */}
-          <h1 className="font-display text-7xl sm:text-8xl lg:text-[96px] font-bold text-ns-white tracking-tighter animate-slide-up">
+          <h1 className="font-display text-6xl sm:text-7xl md:text-8xl lg:text-[110px] font-bold text-ns-white tracking-[-3px] leading-none animate-slide-up">
             Next<span className="text-gradient-blue">Soft</span>
           </h1>
 
           {/* Tagline */}
-          <p className="font-mono text-sm tracking-[6px] uppercase text-ns-muted mt-6 animate-slide-up-delay">
+          <p className="font-mono text-xs sm:text-sm tracking-[6px] uppercase text-ns-muted mt-8 animate-slide-up-delay">
             Software que impulsa negocios
           </p>
 
           {/* Description */}
-          <p className="max-w-xl text-lg text-ns-muted mt-10 animate-slide-up-delay-2">
+          <p className="max-w-lg text-base sm:text-lg text-ns-muted mt-10 leading-relaxed animate-slide-up-delay-2">
             Soluciones SaaS para gestion de obras, turnos inteligentes y clubes
             deportivos. Disenado en Chile, pensado para Latinoamerica.
           </p>
@@ -101,7 +101,7 @@ export default function HomePage() {
           {/* CTA */}
           <Link
             to="#productos"
-            className="mt-10 inline-flex items-center gap-2 rounded-xl bg-ns-primary px-8 py-4 text-white font-semibold hover:bg-ns-primary-light transition"
+            className="mt-12 inline-flex items-center gap-2.5 rounded-xl bg-ns-primary px-8 py-4 text-white font-semibold text-base hover:bg-ns-primary-light transition-all shadow-lg shadow-ns-primary/20 hover:shadow-xl hover:shadow-ns-primary/30"
             onClick={(e) => {
               e.preventDefault();
               document.getElementById('productos')?.scrollIntoView({ behavior: 'smooth' });
@@ -115,7 +115,7 @@ export default function HomePage() {
         {/* Scroll hint */}
         <div className="absolute bottom-10 flex flex-col items-center gap-2 animate-bounce-slow">
           <ChevronDown className="w-5 h-5 text-ns-muted" />
-          <span className="font-mono text-xs tracking-widest uppercase text-ns-muted">
+          <span className="font-mono text-[10px] tracking-[3px] uppercase text-ns-muted">
             Scroll
           </span>
         </div>
@@ -123,7 +123,7 @@ export default function HomePage() {
 
       {/* ─── PRODUCTS ─── */}
       <section id="productos" className="py-24 lg:py-32 border-t border-ns-border">
-        <div className="max-w-[1200px] mx-auto px-6 lg:px-10">
+        <div className="max-w-7xl mx-auto px-8 sm:px-12 lg:px-16">
           <p className="font-mono text-xs tracking-[4px] uppercase text-ns-primary-light mb-4">
             01 — Productos
           </p>
@@ -145,7 +145,7 @@ export default function HomePage() {
 
       {/* ─── MISSION ─── */}
       <section className="py-24 lg:py-32 border-t border-ns-border">
-        <div className="max-w-[1200px] mx-auto px-6 lg:px-10">
+        <div className="max-w-7xl mx-auto px-8 sm:px-12 lg:px-16">
           <p className="font-mono text-xs tracking-[4px] uppercase text-ns-primary-light mb-4">
             02 — Proposito
           </p>
@@ -186,7 +186,7 @@ export default function HomePage() {
 
       {/* ─── CTA ─── */}
       <section className="py-24 lg:py-32 border-t border-ns-border">
-        <div className="max-w-[1200px] mx-auto px-6 lg:px-10 text-center">
+        <div className="max-w-7xl mx-auto px-8 sm:px-12 lg:px-16 text-center">
           <div className="max-w-2xl mx-auto">
             <h2 className="font-display text-3xl lg:text-4xl font-bold text-ns-white tracking-tight mb-6">
               Transforma tu negocio con NextSoft

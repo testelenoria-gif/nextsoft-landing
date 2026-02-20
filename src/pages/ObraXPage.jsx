@@ -93,10 +93,10 @@ export default function ObraXPage() {
   return (
     <main className="min-h-screen bg-ns-black text-ns-text">
       {/* ─── Hero ─── */}
-      <section className="py-24 lg:py-36 relative text-center">
+      <section className="pt-32 lg:pt-40 pb-24 lg:pb-36 relative text-center">
         <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[500px] h-[500px] bg-radial-obra pointer-events-none" />
 
-        <div className="relative z-10 max-w-[1200px] mx-auto px-6 lg:px-10">
+        <div className="relative z-10 max-w-7xl mx-auto px-8 sm:px-12 lg:px-16">
           <img
             src="/logos/obrax-icon.svg"
             alt="ObraX"
@@ -130,7 +130,7 @@ export default function ObraXPage() {
 
       {/* ─── Features ─── */}
       <section className="py-24 border-t border-ns-border">
-        <div className="max-w-[1200px] mx-auto px-6 lg:px-10">
+        <div className="max-w-7xl mx-auto px-8 sm:px-12 lg:px-16">
           <p className="font-mono text-xs tracking-widest uppercase text-obra mb-4">
             FUNCIONALIDADES
           </p>
@@ -157,7 +157,7 @@ export default function ObraXPage() {
 
       {/* ─── Pricing ─── */}
       <section className="py-24 border-t border-ns-border">
-        <div className="max-w-[1200px] mx-auto px-6 lg:px-10">
+        <div className="max-w-7xl mx-auto px-8 sm:px-12 lg:px-16">
           <p className="font-mono text-xs tracking-widest uppercase text-obra mb-4">
             PLANES
           </p>
