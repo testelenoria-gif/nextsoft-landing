@@ -19,6 +19,8 @@
   --color-club-light: #A78BFA;
   --color-synkro: #EF4444;
   --color-synkro-light: #F87171;
+  --color-gcomun: #06B6D4;
+  --color-gcomun-light: #22D3EE;
   --font-display: 'Space Grotesk', sans-serif;
   --font-body: 'DM Sans', sans-serif;
   --font-mono: 'JetBrains Mono', monospace;
@@ -59,6 +61,8 @@ body::before {
 .animate-slide-up-delay-2 { animation: slideUp 0.8s ease 0.4s both; }
 .animate-pulse-dot { animation: pulse 2s infinite; }
 .animate-bounce-slow { animation: bounce 2s infinite 2s; }
+@keyframes progressPulse { 0%, 100% { opacity: 0.6; } 50% { opacity: 1; } }
+.animate-progress-pulse { animation: progressPulse 2s ease-in-out infinite; }
 
 .text-gradient-blue {
   background: linear-gradient(135deg, #3B82F6, #60A5FA);
@@ -72,3 +76,4 @@ body::before {
 .bg-radial-turno { background: radial-gradient(circle, rgba(16, 185, 129, 0.12) 0%, transparent 70%); }
 .bg-radial-club { background: radial-gradient(circle, rgba(139, 92, 246, 0.12) 0%, transparent 70%); }
 .bg-radial-synkro { background: radial-gradient(circle, rgba(239, 68, 68, 0.12) 0%, transparent 70%); }
+.bg-radial-gcomun { background: radial-gradient(circle, rgba(6, 182, 212, 0.12) 0%, transparent 70%); }
